@@ -1,12 +1,11 @@
-Smoke Free 1.0.0: first release.
+Smoke Free 1.0.1: fixes and polish.
 
-A private, evidence-based companion for stopping smoking, or cutting down to stop.
+- Badges you've earned now stay earned after "I've stopped", a fresh start or a new quit date.
+- After a fresh start, milestone notes and letters start again with your new date.
+- Cutting down on cigars, a pipe or shisha now counts what you log today.
+- Reminders are switched off properly after "Delete everything".
+- Your data is never saved unencrypted, even if the phone's secure storage briefly fails.
+- You and a non-smoker uses your age when you stopped; widgets fit portrait home screens.
+- Tidier layouts on small phones and with large text, and large savings shown in short form.
 
-- Smoke-free time, money kept, cigarettes not smoked and life expectancy won back, counted live.
-- 18 health milestones and a body map that brightens as each part recovers, with NHS, CDC and published-study sources.
-- You and a non-smoker: years you can win back by stopping at your age, and your risks compared.
-- Craving SOS, breathing, distractions, a withdrawal guide, stop smoking aids with patch step-downs, and a cut-down plan.
-- Journal check-ins, Remember why with private photos, badges, letters at one month, three, six and every year.
-- Four home-screen widgets, a share picture, reminders with quiet hours, and password-locked backups.
-
-SmokeFree.apk is about 4.4 MB. Android 10 or later. No internet permission, no account, no adverts.
+Android 10 or later. No internet permission. Installs over 1.0.0 and keeps everything.
