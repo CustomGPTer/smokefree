@@ -12,6 +12,30 @@
 
 Smoke Free counts your smoke-free time, money kept and life won back, shows your body repairing stage by stage, and gets you through cravings. Built on NHS guidance and large published studies. Everything stays on the phone, encrypted. No internet permission.
 
+### Your progress
+
+- **18 health milestones:** From pulse and oxygen in the first hours to heart, stroke and cancer risk over 20 years, each with its sources.
+- **A body map:** Brain, senses, lungs, heart, blood and circulation glow brighter as each one recovers.
+- **You and a non-smoker:** Years you can win back by stopping at your age, your chance of living to 79, and your risks compared.
+
+### Money and motivation
+
+- **Money kept:** Cigarettes, roll-ups, cigars, pipe and shisha, with UK prices filled in and price rises tracked.
+- **A savings jar and goals:** Watch it fill towards something you want, then tap Bought it.
+- **Badges and letters:** Quiet badges, and a letter looking back at one month, three, six and every year.
+
+### Getting through it
+
+- **Craving SOS:** A five-minute guided wave, breathing, quick distractions and your own reasons and photos.
+- **Patterns and a withdrawal guide:** Your hardest hours, what sets cravings off, and what to expect week by week.
+- **Cut down to stop:** A daily limit that steps down each week to your stop day, and stop smoking aids with patch step-downs.
+
+### Made for your phone
+
+- **Four home-screen widgets:** Smoke-free time, money kept, your next milestone and one-tap SOS.
+- **Reminders you choose:** Milestones, a daily check-in and a heads-up before your hardest time, with quiet hours.
+- **A share picture:** Numbers only, never your notes, through your phone's own share menu.
+
 ## Download the Smoke Free APK
 
 - **Official download:** [torusapps.com/smokefree](https://torusapps.com/smokefree/), with the app's screens, release notes and privacy X-ray.
