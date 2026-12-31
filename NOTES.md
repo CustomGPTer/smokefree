@@ -1,11 +1,12 @@
-Smoke Free 1.0.2
+Smoke Free 1.0.3
 
-- Automatic backups make a new file, read it back, and only then retire an older one. Files Smoke Free didn't make are left alone.
-- Restoring checks everything first, and Undo brings back your profile and photos together.
-- Your savings jar takes off what you've spent across all products, and keeps your original start when you change plan.
-- Home, the time widget and share cards all count your streak from the last time you smoked.
-- Browse, edit or delete every craving, with Undo, and page through all your journal check-ins.
-- SOS works while the app is locked and keeps your personal reasons hidden.
-- Timers keep counting in the background, and reminders are caught up after quiet hours.
+- Fixes. Widgets added before you've set the app up now say Get started instead of showing a very large number of days.
+- Reminders stay off the lock screen, arrive closer to their time, and don't announce milestones you've already seen in the app.
+- Your phone's Back button now goes back a step in setup, and keeps what you've entered.
+- Badges you've earned stay earned after a fresh start.
+- Delete everything also removes any copy the app set aside because it couldn't be read.
+- Removing a stop smoking aid takes you back to your list of aids. Savings goals and backup names work whatever language your phone uses.
+- Amounts on Home fit narrow phones and large text, so your savings are never cut short.
+- Screen readers name every switch, and you can tap anywhere on its row.
 
 Installs over the earlier version and keeps everything.
